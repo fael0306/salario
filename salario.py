@@ -18,7 +18,7 @@ class Config:
         "CORTE": pd.Timestamp("2023-01-01"),
         "INICIO": "2019-01-01",
     }
-    ARQUIVO = Path(r"C:\Users\rafael.balbino\Downloads\salario-main\salario-main\salarionominalnecessario.csv")
+    ARQUIVO = Path("salarionominalnecessario.csv")
 
 
 def carregar_dados(caminho: Path) -> pd.DataFrame:
